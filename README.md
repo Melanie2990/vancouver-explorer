@@ -15,7 +15,7 @@ and food trees) across Vancouver neighbourhoods. It produces:
 Once deployed, the interactive map is available at:
 
 ```text
-https://<your-github-username>.github.io/<your-repo-name>/
+https://melanie2990.github.io/vancouver-explorer/
 ```
 
 The deployed file is `docs/index.html`, which the included `main.py`
@@ -155,7 +155,7 @@ git init
 git add .
 git commit -m "Initial final project submission"
 git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo-name>.git
+git remote add origin https://github.com/Melanie2990/vancouver-explorer.git
 git push -u origin main
 ```
 
@@ -182,7 +182,7 @@ This regenerates `docs/index.html` (the file GitHub Pages serves).
 Your live map URL will look like:
 
 ```text
-https://<your-username>.github.io/<your-repo-name>/
+https://melanie2990.github.io/vancouver-explorer/
 ```
 
 ### D. Update the live map after code/data changes
